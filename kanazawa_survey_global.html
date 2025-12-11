@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>金沢市商業施設魅力度評価アンケート</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.5; }
+        table { border-collapse: collapse; width: 100%; margin-top: 1em; }
+        th, td { border: 1px solid #ccc; padding: 8px; vertical-align: top; }
+        th { background-color: #f0f0f0; }
+        img { max-width: 200px; height: auto; }
+    </style>
+</head>
+<body>
+<h1>金沢市の商業施設魅力度評価アンケート</h1>
+<p>このアンケートでは、金沢市および周辺の商業施設の「魅力度」を評価していただきます。まず、日常的によく利用する商業施設から基準とする施設を1つ選んでください。基準施設の魅力度は<strong>100点固定</strong>としますので、評価の際は自分が選んだ基準施設には「100」を入力してください。その他の施設については、基準施設と比べた魅力度を数字で入力してください。基準施設より魅力的であれば100より大きな数字、劣っている場合は100より小さな数字を記入し、訪れたことがない施設には「0」を入力してください。</p>
+
+<!-- Form submission via FormSubmit to collect responses -->
+<form action="https://formsubmit.co/kuuma20021221@gmail.com" method="POST">
+    <!-- 回答者属性入力欄 -->
+    <h2>回答者属性</h2>
+    <p>以下の質問にお答えください。</p>
+    <p>お住まいの地域の郵便番号を教えてください（数字のみ）：<br>
+        <input type="number" name="zip_code" inputmode="numeric" pattern="\d*" placeholder="例: 9200000">
+    </p>
+    <p>性別を教えてください：<br>
+        <label><input type="radio" name="gender" value="male"> 男性</label><br>
+        <label><input type="radio" name="gender" value="female"> 女性</label><br>
+        <label><input type="radio" name="gender" value="nonbinary"> どちらでもない</label>
+    </p>
+    <p>年代を教えてください：<br>
+        <label><input type="radio" name="age_group" value="10s"> 10代</label><br>
+        <label><input type="radio" name="age_group" value="20s"> 20代</label><br>
+        <label><input type="radio" name="age_group" value="30s"> 30代</label><br>
+        <label><input type="radio" name="age_group" value="40s"> 40代</label><br>
+        <label><input type="radio" name="age_group" value="50s"> 50代</label><br>
+        <label><input type="radio" name="age_group" value="60plus"> 60代以上</label>
+    </p>
+    <p>普段の主な移動手段を教えてください：<br>
+        <label><input type="radio" name="transport" value="car"> 自家用車</label><br>
+        <label><input type="radio" name="transport" value="public_transport"> 公共交通機関（バス・電車）</label><br>
+        <label><input type="radio" name="transport" value="bicycle"> 自転車</label><br>
+        <label><input type="radio" name="transport" value="walking"> 徒歩</label><br>
+        <label><input type="radio" name="transport" value="other"> その他</label>
+    </p>
+    <p>どのような施設に魅力を感じるか、あれば教えてください（任意）：<br>
+        <textarea name="preference_comment" rows="3" cols="40" placeholder="自由記述"></textarea>
+    </p>
+
+    <!-- 基準施設の選択セクション -->
+    <h2>基準施設の選択</h2>
+    <p>以下の施設の中から、あなたが基準とする施設を1つ選んでください（ラジオボタンで選択）。</p>
+    <label><input type="radio" name="baseline" value="aeonmall_hakusan"> イオンモール白山（Aeon Mall Hakusan）</label><br>
+    <label><input type="radio" name="baseline" value="kanazawa_forus"> 金沢フォーラス（Kanazawa Forus）</label><br>
+    <label><input type="radio" name="baseline" value="kanazawa_mza"> 金沢エムザ（Kanazawa MZA）</label><br>
+    <label><input type="radio" name="baseline" value="korinbo_atrio"> 香林坊アトリオ（Korinbo Atrio）</label><br>
+    <label><input type="radio" name="baseline" value="katamachi_kirara"> 片町きらら（Katamachi Kirara）</label><br>
+
+    <!-- 基準施設の魅力度は100点固定なので入力欄は不要 -->
+    <p><strong>基準施設の魅力度は100点です。</strong></p>
+
+    <h2>各施設の魅力度評価</h2>
+    <p>以下の表では、各施設について、あなたが選んだ基準施設と比較した魅力度を数字で入力してください。<br>
+    ・選択した基準施設には <strong>100</strong> を入力してください。<br>
+    ・訪れたことがない施設には <strong>0</strong> を入力してください。<br>
+    ・その他の施設は、基準施設より魅力的であれば100より大きな数字、劣っている場合は100より小さな数字を入力してください。</p>
+    <table>
+        <tr>
+            <th>施設名</th>
+            <th>写真</th>
+            <th>魅力度（数値）</th>
+        </tr>
+        <tr>
+            <td>イオンモール白山<br><small>(Aeon Mall Hakusan)</small></td>
+            <td><img src="aeonmall_hakusan.webp" alt="Aeon Mall Hakusan"></td>
+            <td><input type="text" name="aeonmall_hakusan_rating"></td>
+        </tr>
+        <tr>
+            <td>金沢フォーラス<br><small>(Kanazawa Forus)</small></td>
+            <td><img src="kanazawa_forus.webp" alt="Kanazawa Forus"></td>
+            <td><input type="text" name="kanazawa_forus_rating"></td>
+        </tr>
+        <tr>
+            <td>金沢エムザ<br><small>(Kanazawa MZA)</small></td>
+            <td><img src="kanazawa_mza.webp" alt="Kanazawa MZA"></td>
+            <td><input type="text" name="kanazawa_mza_rating"></td>
+        </tr>
+        <tr>
+            <td>香林坊アトリオ<br><small>(Korinbo Atrio)</small></td>
+            <td><img src="korinbo_atrio.webp" alt="Korinbo Atrio"></td>
+            <td><input type="text" name="korinbo_atrio_rating"></td>
+        </tr>
+        <tr>
+            <td>フェアモール松任<br><small>(Fairmall Matsuto)</small></td>
+            <td><img src="fairmall_matsuto.webp" alt="Fairmall Matsuto"></td>
+            <td><input type="text" name="fairmall_matsuto_rating"></td>
+        </tr>
+        <tr>
+            <td>イオンタウン金沢示野<br><small>(Aeon Town Kanazawa Shimenon)</small></td>
+            <td><img src="aeontown_kanazawa_shimeno.webp" alt="Aeon Town Kanazawa Shimenon"></td>
+            <td><input type="text" name="aeontown_kanazawa_shimeno_rating"></td>
+        </tr>
+        <tr>
+            <td>イオン松任店<br><small>(Aeon Matsuto)</small></td>
+            <td><img src="aeon_matsuto.webp" alt="Aeon Matsuto"></td>
+            <td><input type="text" name="aeon_matsuto_rating"></td>
+        </tr>
+        <tr>
+            <td>イオン金沢店<br><small>(Aeon Kanazawa)</small></td>
+            <td><img src="aeon_kanazawa.jpg" alt="Aeon Kanazawa"></td>
+            <td><input type="text" name="aeon_kanazawa_rating"></td>
+        </tr>
+        <tr>
+            <td>アル・プラザ金沢<br><small>(Al Plaza Kanazawa)</small></td>
+            <td><img src="alplaza_kanazawa.webp" alt="Al Plaza Kanazawa"></td>
+            <td><input type="text" name="alplaza_kanazawa_rating"></td>
+        </tr>
+        <tr>
+            <td>アル・プラザ津幡<br><small>(Al Plaza Tsubata)</small></td>
+            <td><img src="alplaza_tsubata.webp" alt="Al Plaza Tsubata"></td>
+            <td><input type="text" name="alplaza_tsubata_rating"></td>
+        </tr>
+        <tr>
+            <td>金沢百番街<br><small>(Kanazawa Hyakubangai)</small></td>
+            <td><img src="kanazawa_hyakubangai.webp" alt="Kanazawa Hyakubangai"></td>
+            <td><input type="text" name="kanazawa_hyakubangai_rating"></td>
+        </tr>
+        <tr>
+            <td>アピタ金沢店<br><small>(Apita Kanazawa)</small></td>
+            <td><img src="apita_kanazawa.webp" alt="Apita Kanazawa"></td>
+            <td><input type="text" name="apita_kanazawa_rating"></td>
+        </tr>
+        <tr>
+            <td>アピタタウン金沢ベイ<br><small>(Apita Town Kanazawa Bay)</small></td>
+            <td><img src="apitatown_kanazawa_bay.webp" alt="Apita Town Kanazawa Bay"></td>
+            <td><input type="text" name="apitatown_kanazawa_bay_rating"></td>
+        </tr>
+        <tr>
+            <td>イオンもりの里店<br><small>(Aeon Morinosato)</small></td>
+            <td><img src="aeon_morinosato.webp" alt="Aeon Morinosato"></td>
+            <td><input type="text" name="aeon_morinosato_rating"></td>
+        </tr>
+        <tr>
+            <td>MEGAドン・キホーテラパーク金沢店<br><small>(Mega Don Quijote LaPark Kanazawa)</small></td>
+            <td><img src="mega_donquijote_kanazawa.webp" alt="Mega Don Quijote LaPark Kanazawa"></td>
+            <td><input type="text" name="mega_donquijote_kanazawa_rating"></td>
+        </tr>
+        <tr>
+            <td>コンフォモール内灘<br><small>(Confo Mall Uchinada)</small></td>
+            <td><img src="confo_mall_uchinada.webp" alt="Confo Mall Uchinada"></td>
+            <td><input type="text" name="confo_mall_uchinada_rating"></td>
+        </tr>
+        <tr>
+            <td>イオン野々市南店<br><small>(Aeon Nonoichi Minami)</small></td>
+            <td><img src="aeon_nonoichi_minami.webp" alt="Aeon Nonoichi Minami"></td>
+            <td><input type="text" name="aeon_nonoichi_minami_rating"></td>
+        </tr>
+        <tr>
+            <td>イオンタウン野々市<br><small>(Aeon Town Nonoichi)</small></td>
+            <td><img src="aeontown_nonoichi.webp" alt="Aeon Town Nonoichi"></td>
+            <td><input type="text" name="aeontown_nonoichi_rating"></td>
+        </tr>
+        <tr>
+            <td>アクロスプラザ野々市<br><small>(Across Plaza Nonoichi)</small></td>
+            <td><img src="acrossplaza_nonoichi.webp" alt="Across Plaza Nonoichi"></td>
+            <td><input type="text" name="acrossplaza_nonoichi_rating"></td>
+        </tr>
+        <tr>
+            <td>ラスパ白山<br><small>(Raspa Hakusan)</small></td>
+            <td><img src="raspa_hakusan.webp" alt="Raspa Hakusan"></td>
+            <td><input type="text" name="raspa_hakusan_rating"></td>
+        </tr>
+        <tr>
+            <td>近江町いちば館<br><small>(Omicho Ichibakan)</small></td>
+            <td><img src="omicho_ichibakan.webp" alt="Omicho Ichibakan"></td>
+            <td><input type="text" name="omicho_ichibakan_rating"></td>
+        </tr>
+        <tr>
+            <td>片町きらら<br><small>(Katamachi Kirara)</small></td>
+            <td><img src="katamachi_kirara.webp" alt="Katamachi Kirara"></td>
+            <td><input type="text" name="katamachi_kirara_rating"></td>
+        </tr>
+        <tr>
+            <td>つるぎショッピングスクエアLET'S<br><small>(Tsurugi Shopping Square LET'S)</small></td>
+            <td><img src="tsurugi_shopping_square_lets.webp" alt="Tsurugi Shopping Square LET'S"></td>
+            <td><input type="text" name="tsurugi_shopping_square_lets_rating"></td>
+        </tr>
+        <tr>
+            <td>香林坊東急スクエア<br><small>(Korinbo Tokyu Square)</small></td>
+            <td><img src="korinbo_tokyu_square.webp" alt="Korinbo Tokyu Square"></td>
+            <td><input type="text" name="korinbo_tokyu_square_rating"></td>
+        </tr>
+    </table>
+    <!-- hidden fields to control FormSubmit behavior -->
+    <input type="hidden" name="_subject" value="金沢市商業施設魅力度アンケートの回答">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <!-- インストラクション: 全ての項目を入力したら下の送信ボタンを押してください -->
+    <p style="margin-top:1em;">すべての施設について入力が終わったら、下の<strong>送信する</strong>ボタンをクリックして回答を送信してください。</p>
+    <!-- ボタンをページ最下部中央に配置 -->
+    <div style="text-align:center; margin-top:1em; margin-bottom:2em;">
+        <button type="submit">送信する</button>
+    </div>
+</form>
+</body>
+</html>
